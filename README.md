@@ -1,5 +1,6 @@
 ## Hi, I'm Juan Manuel 👋
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-juanmaav92.github.io-6ee7a8?style=flat-square&logo=astro&logoColor=white)](https://juanmaav92.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-juanMaAV92-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juanmaav92/)
 [![Follow](https://img.shields.io/github/followers/juanMaAV92?label=Follow&style=flat-square&logo=github)](https://github.com/juanMaAV92)
 
@@ -19,6 +20,18 @@ I design the architecture, build the microservices behind it, and lead the team 
 ---
 
 ### 📦 Featured Projects
+
+**Products** — what I'm building right now:
+
+<a href="https://github.com/juanMaAV92/steer">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=juanMaAV92&repo=steer&theme=tokyonight&hide_border=true&show_owner=false&v=2" />
+</a>
+
+<sub>🚀 <b>steer</b> · open-source CLI + TUI that brings PaaS-like deploys to your own AWS. Single Go binary, guardrails, interactive deploys; cloud-agnostic core ready for multi-cloud. <i>(in progress)</i></sub>
+
+<br/>
+
+**pulso** — B2B SaaS <i>(in progress)</i>: an AI bot books appointments, re-engages customers and handles WhatsApp conversations for local service businesses. Go + Next.js, event-driven architecture. → [read more](https://juanmaav92.github.io/pulso)
 
 **Platform libraries** — reusable foundations I built for microservices, in two stacks. Observability-first, interface/port-driven, fully tested with CI:
 
@@ -71,5 +84,10 @@ I design the architecture, build the microservices behind it, and lead the team 
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)](https://www.postman.com/)
 
 ---
+
+### 📫 Get in touch
+
+Open to backend & tech-lead roles — and selected freelance work.
+Reach me via [LinkedIn](https://www.linkedin.com/in/juanmaav92/) or the contact form on [my site](https://juanmaav92.github.io/#contacto).
 
 <sub>Electronic Engineer at heart — ask me about Raspberry Pi, Arduino, or embedded C. 🤖</sub>
