@@ -1,8 +1,7 @@
 ## Hi, I'm Juan Manuel 👋
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-juanmaav92.github.io-6ee7a8?style=flat-square&logo=astro&logoColor=white)](https://juanmaav92.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-juanMaAV92-20252d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juanmaav92/)
-[![Follow](https://img.shields.io/github/followers/juanMaAV92?label=Follow&style=flat-square&logo=github&color=20252d&labelColor=20252d)](https://github.com/juanMaAV92)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-juanMaAV92-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juanmaav92/)
 
 **Backend Engineer & Tech Lead** · distributed systems & microservices.
 
