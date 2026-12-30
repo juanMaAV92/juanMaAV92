@@ -22,7 +22,11 @@ Independently, I also design and build digital products: websites, apps and cust
 
 ### 📦 Selected work
 
-**Products** — designed and built end to end:
+**Products & client work** — designed and built end to end:
+
+<a href="https://juanmaav92.github.io/larimar">
+  <img src="assets/larimar-card.svg" alt="Fundación Larimar — web platform for a nonprofit: public website, workshop registration, verifiable certificates and admin panel" width="820"/>
+</a>
 
 <a href="https://juanmaav92.github.io/cuentas-claras">
   <img src="assets/cuentas-claras-card.svg" alt="cuentas-claras — self-hosted budgeting and investments app" width="820"/>
