@@ -10,8 +10,8 @@
   <rect x="24" y="26" width="3" height="16" rx="1.5" fill="#6ee7a8"/>
   <text x="36" y="39" class="title">Fundación Larimar</text>
   <text x="212" y="39" class="meta">· client work · launching soon</text>
-  <text x="36" y="70" class="desc">Web platform for a nonprofit that provides psychosocial support: public website,</text>
-  <text x="36" y="89" class="desc">workshop registration, verifiable certificates and an admin panel.</text>
+  <text x="36" y="70" class="desc">Website for a nonprofit that provides psychosocial support, with workshop</text>
+  <text x="36" y="89" class="desc">registration, verifiable certificates and an admin panel for the team.</text>
   <circle cx="41" cy="110" r="4.5" fill="#3178c6"/>
   <text x="52" y="114" class="meta">TypeScript</text>
   <text x="708" y="114" class="link">read more →</text>

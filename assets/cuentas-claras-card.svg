@@ -10,8 +10,8 @@
   <rect x="24" y="26" width="3" height="16" rx="1.5" fill="#6ee7a8"/>
   <text x="36" y="39" class="title">cuentas-claras</text>
   <text x="183" y="39" class="meta">· personal &amp; shared finances · in real use</text>
-  <text x="36" y="70" class="desc">Self-hosted budgeting and investments app that replaced a family spreadsheet.</text>
-  <text x="36" y="89" class="desc">React SPA + Hono API, SQLite, verified backups and invite-only auth with passkeys.</text>
+  <text x="36" y="70" class="desc">Budgeting and investments app that replaced a family spreadsheet.</text>
+  <text x="36" y="89" class="desc">It runs on a private server and access is by invitation only.</text>
   <circle cx="41" cy="110" r="4.5" fill="#3178c6"/>
   <text x="52" y="114" class="meta">TypeScript</text>
   <text x="708" y="114" class="link">read more →</text>

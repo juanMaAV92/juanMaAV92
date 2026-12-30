@@ -10,8 +10,8 @@
   <rect x="24" y="26" width="3" height="16" rx="1.5" fill="#6ee7a8"/>
   <text x="36" y="39" class="title">mermaid-styler</text>
   <text x="183" y="39" class="meta">· developer tool · local-first</text>
-  <text x="36" y="70" class="desc">Local-first presentation layer for AI-generated Mermaid: paste the source, tune the</text>
-  <text x="36" y="89" class="desc">visual system, and export a shareable SVG or PNG without sending the diagram away.</text>
+  <text x="36" y="70" class="desc">Paste an AI-generated Mermaid diagram, adjust how it looks and export it</text>
+  <text x="36" y="89" class="desc">as SVG or PNG without uploading it anywhere.</text>
   <circle cx="41" cy="110" r="4.5" fill="#3178c6"/>
   <text x="52" y="114" class="meta">TypeScript</text>
   <text x="708" y="114" class="link">read more →</text>
