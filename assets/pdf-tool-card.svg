@@ -9,9 +9,9 @@
   <rect x="0.5" y="0.5" width="819" height="129" rx="10" fill="#0d0f12" stroke="#20252d"/>
   <rect x="24" y="26" width="3" height="16" rx="1.5" fill="#6ee7a8"/>
   <text x="36" y="39" class="title">pdf-tool</text>
-  <text x="125" y="39" class="meta">· desktop app + CLI · private PDF workflows</text>
-  <text x="36" y="70" class="desc">Desktop app and CLI to compress, merge, protect and watermark PDFs, fully offline.</text>
-  <text x="36" y="89" class="desc">Python + Flet, plugin architecture, automated macOS/Windows releases.</text>
+  <text x="125" y="39" class="meta">· desktop app + CLI · works offline</text>
+  <text x="36" y="70" class="desc">Desktop app and CLI to compress, merge, protect and watermark PDFs offline.</text>
+  <text x="36" y="89" class="desc">Built in Python, with releases for macOS and Windows.</text>
   <circle cx="41" cy="110" r="4.5" fill="#3572A5"/>
   <text x="52" y="114" class="meta">Python</text>
   <text x="708" y="114" class="link">read more →</text>
