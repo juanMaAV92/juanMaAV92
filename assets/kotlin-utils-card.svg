@@ -8,8 +8,8 @@
   <rect x="0.5" y="0.5" width="819" height="129" rx="10" fill="#0d0f12" stroke="#20252d"/>
   <rect x="24" y="26" width="3" height="16" rx="1.5" fill="#6ee7a8"/>
   <text x="36" y="39" class="title">kotlin-utils</text>
-  <text x="36" y="70" class="desc">Framework-agnostic Kotlin utility library (coroutines-native): flow/saga engine,</text>
-  <text x="36" y="89" class="desc">structured JSON logging, exponential-backoff retry, validation DSL.</text>
+  <text x="36" y="70" class="desc">Framework-agnostic Kotlin utility library for virtual threads: sagas with undo,</text>
+  <text x="36" y="89" class="desc">structured JSON logging, retry with backoff, validation DSL.</text>
   <circle cx="41" cy="110" r="4.5" fill="#A97BFF"/>
   <text x="52" y="114" class="meta">Kotlin</text>
 </svg>
