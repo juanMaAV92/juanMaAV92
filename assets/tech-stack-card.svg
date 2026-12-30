@@ -1,55 +1,68 @@
-<svg width="820" height="196" viewBox="0 0 820 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="820" height="236" viewBox="0 0 820 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     text { font-family: 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
     .label { font-size: 12px; fill: #6b7480; }
     .chip-text { font-size: 12px; fill: #c8cfd8; }
     .chip { fill: #14171c; stroke: #20252d; }
   </style>
-  <rect x="0.5" y="0.5" width="819" height="195" rx="10" fill="#0d0f12" stroke="#20252d"/>
+  <rect x="0.5" y="0.5" width="819" height="235" rx="10" fill="#0d0f12" stroke="#20252d"/>
 
   <rect x="24" y="31" width="3" height="12" rx="1.5" fill="#6ee7a8"/>
   <text x="36" y="42" class="label">Languages</text>
-  <rect x="230" y="26" width="39" height="24" rx="12" class="chip"/>
-  <text x="249.5" y="42" class="chip-text" text-anchor="middle">Go</text>
-  <rect x="279" y="26" width="67" height="24" rx="12" class="chip"/>
-  <text x="312.5" y="42" class="chip-text" text-anchor="middle">Kotlin</text>
-  <rect x="356" y="26" width="67" height="24" rx="12" class="chip"/>
-  <text x="389.5" y="42" class="chip-text" text-anchor="middle">Python</text>
-  <rect x="433" y="26" width="96" height="24" rx="12" class="chip"/>
-  <text x="481" y="42" class="chip-text" text-anchor="middle">TypeScript</text>
+  <rect x="210" y="26" width="39" height="24" rx="12" class="chip"/>
+  <text x="229.5" y="42" class="chip-text" text-anchor="middle">Go</text>
+  <rect x="259" y="26" width="68" height="24" rx="12" class="chip"/>
+  <text x="293" y="42" class="chip-text" text-anchor="middle">Kotlin</text>
+  <rect x="337" y="26" width="68" height="24" rx="12" class="chip"/>
+  <text x="371" y="42" class="chip-text" text-anchor="middle">Python</text>
+  <rect x="415" y="26" width="97" height="24" rx="12" class="chip"/>
+  <text x="463.5" y="42" class="chip-text" text-anchor="middle">TypeScript</text>
 
   <rect x="24" y="71" width="3" height="12" rx="1.5" fill="#6ee7a8"/>
-  <text x="36" y="82" class="label">Backend &amp; Frameworks</text>
-  <rect x="230" y="66" width="53" height="24" rx="12" class="chip"/>
-  <text x="256.5" y="82" class="chip-text" text-anchor="middle">Echo</text>
-  <rect x="293" y="66" width="104" height="24" rx="12" class="chip"/>
-  <text x="345" y="82" class="chip-text" text-anchor="middle">Spring Boot</text>
-  <rect x="407" y="66" width="67" height="24" rx="12" class="chip"/>
-  <text x="440.5" y="82" class="chip-text" text-anchor="middle">Vert.x</text>
-  <rect x="484" y="66" width="75" height="24" rx="12" class="chip"/>
-  <text x="521.5" y="82" class="chip-text" text-anchor="middle">Quarkus</text>
-  <rect x="569" y="66" width="75" height="24" rx="12" class="chip"/>
-  <text x="606.5" y="82" class="chip-text" text-anchor="middle">FastAPI</text>
+  <text x="36" y="82" class="label">Backend</text>
+  <rect x="210" y="66" width="53" height="24" rx="12" class="chip"/>
+  <text x="236.5" y="82" class="chip-text" text-anchor="middle">Echo</text>
+  <rect x="273" y="66" width="104" height="24" rx="12" class="chip"/>
+  <text x="325" y="82" class="chip-text" text-anchor="middle">Spring Boot</text>
+  <rect x="387" y="66" width="68" height="24" rx="12" class="chip"/>
+  <text x="421" y="82" class="chip-text" text-anchor="middle">Vert.x</text>
+  <rect x="465" y="66" width="75" height="24" rx="12" class="chip"/>
+  <text x="502.5" y="82" class="chip-text" text-anchor="middle">Quarkus</text>
+  <rect x="550" y="66" width="75" height="24" rx="12" class="chip"/>
+  <text x="587.5" y="82" class="chip-text" text-anchor="middle">FastAPI</text>
 
   <rect x="24" y="111" width="3" height="12" rx="1.5" fill="#6ee7a8"/>
-  <text x="36" y="122" class="label">Data &amp; Messaging</text>
-  <rect x="230" y="106" width="96" height="24" rx="12" class="chip"/>
-  <text x="278" y="122" class="chip-text" text-anchor="middle">PostgreSQL</text>
-  <rect x="336" y="106" width="75" height="24" rx="12" class="chip"/>
-  <text x="373.5" y="122" class="chip-text" text-anchor="middle">MongoDB</text>
-  <rect x="421" y="106" width="60" height="24" rx="12" class="chip"/>
-  <text x="451" y="122" class="chip-text" text-anchor="middle">Redis</text>
-  <rect x="491" y="106" width="60" height="24" rx="12" class="chip"/>
-  <text x="521" y="122" class="chip-text" text-anchor="middle">Kafka</text>
+  <text x="36" y="122" class="label">Frontend</text>
+  <rect x="210" y="106" width="61" height="24" rx="12" class="chip"/>
+  <text x="240.5" y="122" class="chip-text" text-anchor="middle">React</text>
+  <rect x="281" y="106" width="75" height="24" rx="12" class="chip"/>
+  <text x="318.5" y="122" class="chip-text" text-anchor="middle">Next.js</text>
 
   <rect x="24" y="151" width="3" height="12" rx="1.5" fill="#6ee7a8"/>
-  <text x="36" y="162" class="label">Infra &amp; Observability</text>
-  <rect x="230" y="146" width="46" height="24" rx="12" class="chip"/>
-  <text x="253" y="162" class="chip-text" text-anchor="middle">AWS</text>
-  <rect x="286" y="146" width="89" height="24" rx="12" class="chip"/>
-  <text x="330.5" y="162" class="chip-text" text-anchor="middle">Terraform</text>
-  <rect x="385" y="146" width="67" height="24" rx="12" class="chip"/>
-  <text x="418.5" y="162" class="chip-text" text-anchor="middle">Docker</text>
-  <rect x="462" y="146" width="75" height="24" rx="12" class="chip"/>
-  <text x="499.5" y="162" class="chip-text" text-anchor="middle">Datadog</text>
+  <text x="36" y="162" class="label">Data &amp; Messaging</text>
+  <rect x="210" y="146" width="97" height="24" rx="12" class="chip"/>
+  <text x="258.5" y="162" class="chip-text" text-anchor="middle">PostgreSQL</text>
+  <rect x="317" y="146" width="75" height="24" rx="12" class="chip"/>
+  <text x="354.5" y="162" class="chip-text" text-anchor="middle">MongoDB</text>
+  <rect x="402" y="146" width="61" height="24" rx="12" class="chip"/>
+  <text x="432.5" y="162" class="chip-text" text-anchor="middle">Redis</text>
+  <rect x="473" y="146" width="61" height="24" rx="12" class="chip"/>
+  <text x="503.5" y="162" class="chip-text" text-anchor="middle">Kafka</text>
+  <rect x="544" y="146" width="75" height="24" rx="12" class="chip"/>
+  <text x="581.5" y="162" class="chip-text" text-anchor="middle">SQS/SNS</text>
+
+  <rect x="24" y="191" width="3" height="12" rx="1.5" fill="#6ee7a8"/>
+  <text x="36" y="202" class="label">Infra &amp; Observability</text>
+  <rect x="210" y="186" width="46" height="24" rx="12" class="chip"/>
+  <text x="233" y="202" class="chip-text" text-anchor="middle">AWS</text>
+  <rect x="266" y="186" width="90" height="24" rx="12" class="chip"/>
+  <text x="311" y="202" class="chip-text" text-anchor="middle">Terraform</text>
+  <rect x="366" y="186" width="68" height="24" rx="12" class="chip"/>
+  <text x="400" y="202" class="chip-text" text-anchor="middle">Docker</text>
+  <rect x="444" y="186" width="126" height="24" rx="12" class="chip"/>
+  <text x="507" y="202" class="chip-text" text-anchor="middle">GitHub Actions</text>
+  <rect x="580" y="186" width="118" height="24" rx="12" class="chip"/>
+  <text x="639" y="202" class="chip-text" text-anchor="middle">OpenTelemetry</text>
+  <rect x="708" y="186" width="75" height="24" rx="12" class="chip"/>
+  <text x="745.5" y="202" class="chip-text" text-anchor="middle">Datadog</text>
 </svg>
