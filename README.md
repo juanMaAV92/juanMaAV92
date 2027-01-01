@@ -27,8 +27,8 @@ Products and client work I designed and built:
   <img src="assets/cuentas-claras-card.svg" alt="cuentas-claras — self-hosted budgeting and investments app" width="820"/>
 </a>
 
-<a href="https://juanmaav92.github.io/pdf-tool">
-  <img src="assets/pdf-tool-card.svg" alt="pdf-tool — desktop app and CLI to compress, merge, protect and watermark PDFs, fully offline" width="820"/>
+<a href="https://juanmaav92.github.io/pondif">
+  <img src="assets/pondif-card.svg" alt="Pondif — desktop app to merge, split, compress and protect PDFs without uploading them" width="820"/>
 </a>
 
 <a href="https://juanmaav92.github.io/mermaid-styler">
@@ -41,15 +41,15 @@ Products and client work I designed and built:
 
 Go and Kotlin libraries I wrote to avoid solving the same problems in every microservice. Both run their tests in CI:
 
-<a href="https://github.com/juanMaAV92/go-utils">
-  <img src="assets/go-utils-card.svg" alt="go-utils — Go utility library for AWS microservices" width="820"/>
+<a href="https://juanmaav92.github.io/go-utils">
+  <img src="assets/go-utils-card.svg" alt="go-utils — Go library for services on net/http" width="820"/>
 </a>
 
-<a href="https://github.com/juanMaAV92/kotlin-utils">
-  <img src="assets/kotlin-utils-card.svg" alt="kotlin-utils — framework-agnostic Kotlin utility library" width="820"/>
+<a href="https://juanmaav92.github.io/kotlin-utils">
+  <img src="assets/kotlin-utils-card.svg" alt="kotlin-utils — Kotlin/JVM library for sagas, concurrent tasks and retries" width="820"/>
 </a>
 
-<sub>Used by my service templates: <a href="https://github.com/juanMaAV92/go-echo-blueprint">go-echo-blueprint</a> (Echo) · <a href="https://github.com/juanMaAV92/kotlin-quarkus-blueprint">kotlin-quarkus-blueprint</a> (Quarkus + hexagonal).</sub>
+<sub>Used by my service templates: <a href="https://github.com/juanMaAV92/go-blueprint">go-blueprint</a> (net/http) · <a href="https://github.com/juanMaAV92/kotlin-quarkus-blueprint">kotlin-quarkus-blueprint</a> (Quarkus + hexagonal).</sub>
 
 ---
 
